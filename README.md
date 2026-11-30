@@ -56,7 +56,7 @@ For iOS 3 - iPad 1st gen, 3.? ipsw, taken from ipsw/?/private/var/stash/libexec/
 | **iPhone 5** `iPhone5,1` / `iPhone5,2` | A6 | ❌ | ❌ | ✅ | Works |
 | **iPad (2nd gen)** `iPad2,1-2,4` | A5 | ⏳ | ✅ | ✅ | Every version should work, iPad2,4 doesn't have iOS 4 |
 | **iPad (3rd Gen)** `iPad3,1-3,3` | A5X | ❌ | ⏳ | ⏳ | Untested |
-| **iPad (4th Gen)** `iPad3,4-3,6` | A6X | ❌ | ❌ | ⏳ | Untested |
+| **iPad (4th Gen)** `iPad3,4-3,6` | A6X | ❌ | ❌ | ✅ | Works |
 | **iPad Mini (1st Gen)** `iPad2,5-2,7`| A5 | ❌ | ❌ | ✅ | Works |
 | **iPod Touch (4th Gen)** `iPod4,1` | A4 | ✅ | ✅ | ✅ | Works |
 | **iPod Touch (5th Gen)** `iPod5,1` | A5 | ❌ | ❌ | ✅ | Works |
