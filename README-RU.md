@@ -1,6 +1,6 @@
 ## [English version](https://github.com/AstreelX/new-lockdownd-with-fixed-itunes/blob/main/README.md)
 # lockdownd с синхронизацией с ПК
-
+## Этот репо архивирован с 8 декабря 2026 года, потому что [hacktiv8](https://github.com/overcast302/hacktiv8) теперь обходит iOS 4+ и делает это удобнее. Используйте его, если предпочитаете адекватные однокнопочные решения.
 Патченный lockdownd для обхода активации на iOS 3–6 с сохранением синхронизации с ПК.
 
 ### Сделано [polin0m aka deeptypeflow](https://github.com/deeptypeflow)
