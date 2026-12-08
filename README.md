@@ -1,6 +1,6 @@
 ## **[Читать на русском](README-RU.md)**
 # lockdownd with PC sync
-
+## This repo is archived since 08 December 2026 because [hacktiv8](https://github.com/overcast302/hacktiv8) now bypasses iOS 4+ better and more convenient. Use it if you prefer normal 1-button solutions.
 The patched lockdownd to bypass activation on iOS 3 to 6 while maintaining PC sync functionality. 
 ### Made by [polin0m aka deeptypeflow](https://github.com/deeptypeflow)
 
